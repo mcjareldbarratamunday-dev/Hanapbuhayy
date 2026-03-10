@@ -1,8 +1,10 @@
 <?php
 $host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "hanapbuhay";
+$user = 'llvuenzx_mcjareld';
+
+$pass = 'Mcjareldtamunday917';
+
+$dbname = 'llvuenzx_hanapbuhay';
 
 // MySQLi Connection (ito ang kailangan ng signup.php mo)
 $conn = new mysqli($host, $user, $pass, $dbname);
